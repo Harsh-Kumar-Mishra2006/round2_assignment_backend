@@ -21,6 +21,10 @@ const PostSchema = new mongoose.Schema({
     type: mongoose.Schema.Types.ObjectId,
     ref: 'User'
   }],
+  // --- ADD THESE NEW AI FIELDS ---
+  tags: [{ type: String }], 
+  aiSummary: { type: String, default: "" },
+  // -------------------------------
   createdAt: {
     type: Date,
     default: Date.now
@@ -30,7 +34,6 @@ const PostSchema = new mongoose.Schema({
   toObject: { virtuals: true }
 });
 
-// Reverse populate with virtuals
 PostSchema.virtual('comments', {
   ref: 'Comment',
   localField: '_id',

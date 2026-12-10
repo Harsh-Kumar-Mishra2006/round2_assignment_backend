@@ -1,3 +1,4 @@
+//server.js
 const express = require('express');
 const cors = require('cors');
 const dotenv = require('dotenv');
@@ -73,10 +74,4 @@ const server = app.listen(PORT, () => {
    Local: http://localhost:${PORT}
    Frontend: https://round2-assignment-frontend.onrender.com
   `);
-});
-
-// Handle unhandled promise rejections
-process.on('unhandledRejection', (err, promise) => {
-  console.log(` Error: ${err.message}`);
-  server.close(() => process.exit(1));
 });

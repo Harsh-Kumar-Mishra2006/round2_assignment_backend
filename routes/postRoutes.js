@@ -6,9 +6,18 @@ const {
   createPost,
   updatePost,
   deletePost,
-  likePost
+  likePost,
+  generateTitlesAndTags,
+  spellCheckPost,
+  summarizePost
 } = require('../controllers/postController');
 const { protect } = require('../middleware/auth');
+
+// --- AI ROUTES (Must go BEFORE /:id routes) ---
+router.post('/ai/titles-tags', protect, generateTitlesAndTags);
+router.post('/ai/spellcheck', protect, spellCheckPost);
+router.post('/:id/summarize', protect, summarizePost);
+// ------------------------------------------------
 
 router.route('/')
   .get(getPosts)

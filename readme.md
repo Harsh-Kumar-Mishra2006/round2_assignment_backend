@@ -1,8 +1,8 @@
-# 📝 Blog Platform API
+# Blog Platform API
 
 A fully-featured RESTful API for a blog platform as a part of Round 2 Assignment from DekNek3D. It has features like user authentication, post management, comments, and likes. Built with **MVC architecture** using Node.js, Express, MongoDB, and JWT.
 
-## 🚀 Live Demo
+## Live Demo
 
 **Frontend:** [https://round2-assignment-frontend.onrender.com](https://round2-assignment-frontend.onrender.com)  
 **Backend API:** [https://round2-assignment-backend.onrender.com](https://round2-assignment-backend.onrender.com)
